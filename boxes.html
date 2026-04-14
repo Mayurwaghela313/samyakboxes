@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boxes - Samyak</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        primary: '#0B3C5D',
+        secondary: '#1D6FA3'
+      }
+    }
+  }
+}
+</script>
+</head>
+
+<body class="font-sans text-gray-800">
+
+<!-- NAVBAR -->
+<header class="fixed w-full bg-white/70 backdrop-blur shadow z-50">
+  <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+    <img src="images/logo.png" class="h-10">
+    <nav class="hidden md:flex gap-8 font-medium">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="boxes.html" class="text-secondary font-bold">Boxes</a>
+      <a href="applications.html">Applications</a>
+      <a href="awards.html">Awards</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="pt-32 pb-20 text-center bg-gradient-to-r from-primary to-secondary text-white">
+  <h1 class="text-5xl font-bold">Our Packaging Boxes</h1>
+  <p class="mt-4">Crafted for elegance, durability & brand value</p>
+</section>
+
+<!-- BOX GRID (6 IMAGES) -->
+<section class="py-20 max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-10">
+
+  <!-- Repeat this block -->
+  <div class="group relative" data-aos="zoom-in">
+    <img src="images/box1.jpg" class="rounded-2xl shadow-xl">
+    <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 flex items-center justify-center text-white text-lg font-semibold">
+      Cosmetic Boxes
+    </div>
+  </div>
+
+  <div class="group relative" data-aos="zoom-in">
+    <img src="images/box2.jpg" class="rounded-2xl shadow-xl">
+    <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 flex items-center justify-center text-white">
+      Perfume Boxes
+    </div>
+  </div>
+
+  <div class="group relative" data-aos="zoom-in">
+    <img src="images/box3.jpg" class="rounded-2xl shadow-xl">
+    <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 flex items-center justify-center text-white">
+      Electronics Packaging
+    </div>
+  </div>
+
+  <div class="group relative" data-aos="zoom-in">
+    <img src="images/box4.jpg" class="rounded-2xl shadow-xl">
+    <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 flex items-center justify-center text-white">
+      Food Packaging
+    </div>
+  </div>
+
+  <div class="group relative" data-aos="zoom-in">
+    <img src="images/box5.jpg" class="rounded-2xl shadow-xl">
+    <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 flex items-center justify-center text-white">
+      Gift Boxes
+    </div>
+  </div>
+
+  <div class="group relative" data-aos="zoom-in">
+    <img src="images/box6.jpg" class="rounded-2xl shadow-xl">
+    <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 flex items-center justify-center text-white">
+      Pharma Packaging
+    </div>
+  </div>
+
+</section>
+
+<!-- EXTRA SECTION (IMPORTANT) -->
+<section class="py-20 bg-gray-50">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    <h2 class="text-3xl font-bold text-primary mb-10">Custom Packaging Solutions</h2>
+
+    <p class="max-w-3xl mx-auto mb-10">
+      We offer customized packaging solutions tailored to your brand requirements with premium finishes,
+      innovative structures and high-quality materials.
+    </p>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="p-6 bg-white shadow rounded-xl">Matte / Gloss Finish</div>
+      <div class="p-6 bg-white shadow rounded-xl">Embossing / Foiling</div>
+      <div class="p-6 bg-white shadow rounded-xl">Die-Cut Designs</div>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-primary text-white text-center p-6">
+  <p>© Samyak Enterprises</p>
+</footer>
+
+<script>AOS.init({ duration: 1000 });</script>
+
+</body>
+</html>

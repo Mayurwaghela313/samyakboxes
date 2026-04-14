@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - Samyak</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        primary: '#0B3C5D',
+        secondary: '#1D6FA3'
+      }
+    }
+  }
+}
+</script>
+</head>
+
+<body class="font-sans text-gray-800">
+
+<!-- NAVBAR -->
+<header class="fixed w-full bg-white/70 backdrop-blur shadow z-50">
+  <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+    <img src="images/logo.png" class="h-10">
+    <nav class="hidden md:flex gap-8 font-medium">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="boxes.html">Boxes</a>
+      <a href="applications.html">Applications</a>
+      <a href="awards.html">Awards</a>
+      <a href="contact.html" class="text-secondary font-bold">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="pt-32 pb-20 text-center bg-gradient-to-r from-primary to-secondary text-white">
+  <h1 class="text-5xl font-bold">Contact Us</h1>
+  <p class="mt-4">Let’s build something great together</p>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="py-20 max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12">
+
+  <!-- FORM -->
+  <div data-aos="fade-right">
+    <h2 class="text-3xl font-bold mb-6 text-primary">Send Message</h2>
+
+    <form class="grid gap-6">
+      <input class="p-4 border rounded-xl" placeholder="Your Name">
+      <input class="p-4 border rounded-xl" placeholder="Your Email">
+      <input class="p-4 border rounded-xl" placeholder="Phone Number">
+      <textarea class="p-4 border rounded-xl" rows="5" placeholder="Your Message"></textarea>
+
+      <button class="bg-primary text-white p-4 rounded-xl hover:bg-secondary transition">
+        Submit
+      </button>
+    </form>
+  </div>
+
+  <!-- CONTACT INFO -->
+  <div data-aos="fade-left">
+    <h2 class="text-3xl font-bold mb-6 text-primary">Contact Details</h2>
+
+    <p class="mb-4"><strong>Email:</strong> samyakent.info@gmail.com</p>
+    <p class="mb-4"><strong>Phone:</strong> +91 98193 69105</p>
+    <p class="mb-4"><strong>Alternate:</strong> +91 99201 52266</p>
+
+    <div class="mt-6">
+      <h3 class="font-bold mb-2">Locations</h3>
+      <p>Vasai (Head Office)</p>
+      <p>Indore</p>
+      <p>Sivakasi</p>
+    </div>
+  </div>
+
+</section>
+
+<!-- CTA -->
+<section class="py-20 bg-gray-50 text-center">
+  <h2 class="text-3xl font-bold text-primary mb-4">Ready to Start?</h2>
+  <p class="mb-6">Get in touch with us for premium packaging solutions</p>
+  <a href="mailto:samyakent.info@gmail.com" class="bg-secondary text-white px-8 py-4 rounded-full">
+    Email Us
+  </a>
+</section>
+
+<footer class="bg-primary text-white text-center p-6">
+  <p>© Samyak Enterprises</p>
+</footer>
+
+<script>AOS.init({ duration: 1000 });</script>
+
+</body>
+</html>

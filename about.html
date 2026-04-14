@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About - Samyak</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        primary: '#0B3C5D',
+        secondary: '#1D6FA3'
+      }
+    }
+  }
+}
+</script>
+</head>
+
+<body class="font-sans text-gray-800">
+
+<!-- NAVBAR (SAME AS HOME + LOGO) -->
+<header class="fixed w-full bg-white/70 backdrop-blur-lg shadow z-50">
+  <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+
+    <!-- LOGO -->
+    <img src="images/logo.png" class="h-10 md:h-12">
+
+    <button id="menuBtn" class="md:hidden text-2xl">☰</button>
+
+    <nav class="hidden md:flex gap-8 font-medium">
+      <a href="index.html" class="hover:text-secondary">Home</a>
+      <a href="about.html" class="text-secondary font-semibold">About</a>
+      <a href="boxes.html" class="hover:text-secondary">Boxes</a>
+      <a href="applications.html" class="hover:text-secondary">Applications</a>
+      <a href="awards.html" class="hover:text-secondary">Awards</a>
+      <a href="contact.html" class="hover:text-secondary">Contact</a>
+    </nav>
+  </div>
+
+  <!-- MOBILE MENU -->
+  <div id="mobileMenu" class="hidden flex flex-col p-4 bg-white md:hidden">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="boxes.html">Boxes</a>
+    <a href="applications.html">Applications</a>
+    <a href="awards.html">Awards</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</header>
+
+<!-- HERO BANNER -->
+<section class="pt-32 pb-20 bg-gradient-to-r from-primary to-secondary text-white text-center">
+  <h1 class="text-4xl md:text-6xl font-bold">About Samyak Enterprises</h1>
+  <p class="mt-4 text-lg opacity-90">A tradition of excellence in printing & packaging</p>
+</section>
+
+<!-- ABOUT INTRO -->
+<section class="py-20 max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+  
+  <div data-aos="fade-right">
+    <h2 class="text-3xl font-bold text-primary mb-6">Who We Are</h2>
+
+    <p class="mb-4">
+      Samyak Enterprises, established in 2014, is a one-stop multi-color printing and packaging solution provider.
+    </p>
+
+    <p class="mb-4">
+      We specialize in premium folding boxes that combine quality with visual appeal, serving industries like perfumery, cosmetics, electronics, pharma, and FMCG.
+    </p>
+
+    <p>
+      Our focus is on delivering innovative packaging solutions that enhance product value and brand identity.
+    </p>
+  </div>
+
+  <img src="images/about.jpg" class="rounded-2xl shadow-xl" data-aos="fade-left">
+</section>
+
+<!-- INFRASTRUCTURE -->
+<section class="py-20 bg-gray-50">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    
+    <h2 class="text-3xl font-bold text-primary mb-10" data-aos="fade-up">Our Infrastructure</h2>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="p-6 bg-white rounded-xl shadow" data-aos="zoom-in">
+        Prepress & Design
+      </div>
+      <div class="p-6 bg-white rounded-xl shadow" data-aos="zoom-in">
+        Printing & Finishing
+      </div>
+      <div class="p-6 bg-white rounded-xl shadow" data-aos="zoom-in">
+        Quality Control
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- VISION -->
+<section class="py-20 max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+  
+  <img src="images/vision.jpg" class="rounded-2xl shadow-xl" data-aos="fade-right">
+
+  <div data-aos="fade-left">
+    <h2 class="text-3xl font-bold text-primary mb-6">Our Vision</h2>
+
+    <p class="mb-4">
+      We aim to create a strong bond with our clients through quality packaging solutions and innovative designs.
+    </p>
+
+    <p>
+      With continuous experience, updated technology, and skilled workforce, we strive to make a strong impact in the printing and packaging industry.
+    </p>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="py-20 bg-gray-50">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+
+    <h2 class="text-3xl font-bold text-primary mb-12">Why Choose Us</h2>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="p-6 shadow rounded-xl hover:scale-105 transition">Premium Quality</div>
+      <div class="p-6 shadow rounded-xl hover:scale-105 transition">Latest Technology</div>
+      <div class="p-6 shadow rounded-xl hover:scale-105 transition">Fast Delivery</div>
+      <div class="p-6 shadow rounded-xl hover:scale-105 transition">Design Support</div>
+      <div class="p-6 shadow rounded-xl hover:scale-105 transition">Competitive Pricing</div>
+      <div class="p-6 shadow rounded-xl hover:scale-105 transition">Sustainable Solutions</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-primary text-white text-center p-6">
+  <p>© Samyak Enterprises | ISO 9000:2015 Certified Company</p>
+</footer>
+
+<script>
+AOS.init({ duration: 1000 });
+
+const btn = document.getElementById('menuBtn');
+const mobileMenu = document.getElementById('mobileMenu');
+btn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+</script>
+
+</body>
+</html>

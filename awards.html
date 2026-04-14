@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Awards - Samyak</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        primary: '#0B3C5D',
+        secondary: '#1D6FA3'
+      }
+    }
+  }
+}
+</script>
+</head>
+
+<body class="font-sans text-gray-800">
+
+<!-- NAVBAR -->
+<header class="fixed w-full bg-white/70 backdrop-blur shadow z-50">
+  <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+    <img src="images/logo.png" class="h-10">
+    <nav class="hidden md:flex gap-8 font-medium">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="boxes.html">Boxes</a>
+      <a href="applications.html">Applications</a>
+      <a href="awards.html" class="text-secondary font-bold">Awards</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="pt-32 pb-20 text-center bg-gradient-to-r from-primary to-secondary text-white">
+  <h1 class="text-5xl font-bold">Awards & Recognition</h1>
+  <p class="mt-4">Celebrating excellence in printing & packaging</p>
+</section>
+
+<!-- AWARDS GRID -->
+<section class="py-20 max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-10">
+
+  <div class="p-10 bg-white shadow-xl rounded-2xl text-center" data-aos="fade-up">
+    <h2 class="text-2xl font-bold mb-3">India 5000 Best MSME Awards 2020</h2>
+    <p>Recognized for outstanding contribution in printing & packaging industry.</p>
+  </div>
+
+  <div class="p-10 bg-white shadow-xl rounded-2xl text-center" data-aos="fade-up">
+    <h2 class="text-2xl font-bold mb-3">Rashtriya Udyog Ratna Award 2021</h2>
+    <p>Awarded for excellence in innovation and business performance.</p>
+  </div>
+
+</section>
+
+<!-- ACHIEVEMENT SECTION -->
+<section class="py-20 bg-gray-50 text-center px-6">
+  <h2 class="text-3xl font-bold text-primary mb-6">Our Achievements</h2>
+  <p class="max-w-3xl mx-auto">
+    Over the years, Samyak Enterprises has consistently delivered excellence through
+    quality-driven solutions, advanced technology, and customer satisfaction.
+  </p>
+</section>
+
+<!-- CTA -->
+<section class="py-20 text-center">
+  <h2 class="text-3xl font-bold text-primary mb-6">Work With an Award Winning Company</h2>
+  <a href="contact.html" class="bg-secondary text-white px-8 py-4 rounded-full hover:scale-105 transition">
+    Contact Us
+  </a>
+</section>
+
+<footer class="bg-primary text-white text-center p-6">
+  <p>© Samyak Enterprises | ISO 9000:2015 Certified</p>
+</footer>
+
+<script>AOS.init({ duration: 1000 });</script>
+
+</body>
+</html>
